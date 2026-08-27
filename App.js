@@ -1,12 +1,22 @@
 import { StyleSheet, Text, View } from 'react-native';
 
+import { GluestackUIProvider } from '@/components/ui/gluestack-ui-provider';
+import '@/global.css';
+import { Button, ButtonText } from './components/ui/button';
+
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
 
-         
-    </View>
+    <GluestackUIProvider mode="dark">
+      <View style={styles.container}>
+        <Text>AULA</Text>
+        <Text>DDM I - 2026</Text>
+        <Button variant="secondary" size="default">
+          <ButtonText className= 'font-bold uppercase'>2º Info</ButtonText>
+        </Button>
+      </View>
+    </GluestackUIProvider>
+
   );
 }
 
